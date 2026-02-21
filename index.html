@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Footwear</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: #f8f8f8;
+        color: #111;
+      }
+
+      header {
+        background: white;
+        padding: 20px 10%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        position: sticky;
+        top: 0;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #111;
+        margin-left: 25px;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #777;
+      }
+
+      .hero {
+        height: 90vh;
+        background: url("https://images.unsplash.com/photo-1542291026-7eec264c27ff")
+          center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+      }
+
+      .hero h1 {
+        font-size: 60px;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 20px 40px;
+        border-radius: 10px;
+      }
+
+      .section {
+        padding: 80px 10%;
+        text-align: center;
+      }
+
+      .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .product-card {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        transition: 0.3s;
+      }
+
+      .product-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .product-card img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      .product-card h3 {
+        margin: 15px 0 10px;
+      }
+
+      .product-card p {
+        color: #555;
+        margin-bottom: 10px;
+      }
+
+      button {
+        padding: 10px 20px;
+        border: none;
+        background: black;
+        color: white;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #333;
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px 10%;
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 35px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><strong> </strong></div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Step Into Confidence</h1>
+    </section>
+
+    <section class="section" id="shop">
+      <h2>Featured Collection</h2>
+      <div class="products">
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1608231387042-66d1773070a5"
+            alt="Shoe"
+          />
+          <h3>Urban Runner</h3>
+          <p>$89</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a"
+            alt="Shoe"
+          />
+          <h3>Classic White</h3>
+          <p>$99</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77"
+            alt="Shoe"
+          />
+          <h3>Street High</h3>
+          <p>$120</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p>
+        Designed for comfort. Built for performance. Made for everyday
+        confidence.
+      </p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: vaannii20@email.com</p>
+    </section>
+
+    <footer>
+      <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="https://pl28747085.effectivegatecpm.com/c6/29/93/c62993146f6846bc302f8971169f3045.js"></script>
+  </body>
+</html>
